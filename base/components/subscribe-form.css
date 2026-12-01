@@ -94,7 +94,8 @@
 }
 
 .email-content .buttondown-subscribe-form,
-.email-content .subscribe-form {
+.email-content .subscribe-form,
+.email-content .survey-widget__subscribe-section {
   margin-bottom: calc(var(--space) * 2);
   margin-top: calc(var(--space) * 2);
 }
@@ -279,7 +280,8 @@ a.subscription-success-button:hover {
 #subscribe-form,
 .buttondown-subscribe-form,
 .subscribe-form,
-.subscribe-modal-body {
+.subscribe-modal-body,
+.survey-widget__subscribe-section {
   container-name: subscribe-form;
 
   .confirmation-email-message {

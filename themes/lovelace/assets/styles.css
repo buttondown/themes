@@ -373,7 +373,8 @@ a.buttondown-button:hover {
 /* Subscribe form */
 #subscribe-form,
 .buttondown-subscribe-form,
-.subscribe-form {
+.subscribe-form,
+.survey-widget__subscribe-section {
   max-width: 100%;
 
   .confirmation-email-message {
@@ -389,7 +390,8 @@ a.buttondown-button:hover {
 
 #subscribe-form form,
 .buttondown-subscribe-form form,
-.subscribe-form form {
+.subscribe-form form,
+.survey-widget__subscribe-section form {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
