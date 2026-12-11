@@ -211,6 +211,7 @@ hr {
   flex-direction: column;
   justify-content: center;
   max-width: var(--width-content);
+  min-width: 0;
   position: relative;
   @media (max-width: 600px) {
     padding: calc(var(--space) / 2);
